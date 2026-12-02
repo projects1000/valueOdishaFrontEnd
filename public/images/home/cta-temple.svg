@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" preserveAspectRatio="xMinYMid slice" role="img" aria-label="Silhouette of a Kalinga-style Odisha temple">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6a58"/><stop offset="1" stop-color="#173f33"/></linearGradient>
+    <radialGradient id="moon" cx="720" cy="130" r="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e8c36a" stop-opacity=".45"/><stop offset="1" stop-color="#e8c36a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1000" height="400" fill="url(#sky)"/>
+  <rect width="1000" height="400" fill="url(#moon)"/>
+  <g fill="#0f2f26" opacity=".92">
+    <!-- main curvilinear tower (rekha deul) -->
+    <path d="M520 400V250c0-60 18-120 44-170 8-14 16-24 24-30 8 6 16 16 24 30 26 50 44 110 44 170v150Z"/>
+    <path d="M556 52h64v10h-64z"/><ellipse cx="588" cy="46" rx="26" ry="8"/><path d="M588 14v22" stroke="#0f2f26" stroke-width="4"/><circle cx="588" cy="12" r="5"/>
+    <!-- porch (jagamohana) pyramidal roof -->
+    <path d="M330 400V300h150v100Z"/>
+    <path d="M340 300l30-38h80l30 38Z"/><path d="M372 262l22-30h42l22 30Z"/><path d="M396 232l18-24h20l18 24Z"/><circle cx="414" cy="204" r="7"/>
+    <!-- smaller shrine -->
+    <path d="M700 400V300c0-34 10-60 28-84 18 24 28 50 28 84v100Z"/><circle cx="728" cy="208" r="6"/>
+    <path d="M0 400V360c120-14 200 4 320-8v48Z"/><path d="M780 400V356c80-12 140 6 220-6v50Z"/>
+  </g>
+  <g stroke="#2f6a58" stroke-width="2" opacity=".55" fill="none"><path d="M588 90v300M560 120v270M616 120v270"/><path d="M360 340v60M400 340v60M440 340v60"/></g>
+</svg>

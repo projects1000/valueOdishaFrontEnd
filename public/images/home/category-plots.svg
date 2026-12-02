@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Aerial view of residential plots">
+  <rect width="800" height="450" fill="#b9d48f"/>
+  <g fill="#a8c67c"><rect x="0" y="0" width="800" height="70"/><rect x="0" y="390" width="800" height="60"/></g>
+  <g fill="#8f948f"><rect x="0" y="206" width="800" height="26"/><rect x="236" y="0" width="22" height="450"/><rect x="540" y="0" width="22" height="450"/></g>
+  <g stroke="#e9ebe3" stroke-width="2" stroke-dasharray="14 10"><path d="M0 219h800"/><path d="M247 0v450M551 0v450"/></g>
+  <g stroke="#f7f4e6" stroke-width="3">
+    <rect x="22" y="84" width="94" height="108" fill="#e6d9a8"/><rect x="122" y="84" width="102" height="108" fill="#cfe2a4"/>
+    <rect x="22" y="248" width="94" height="124" fill="#d9e5ad"/><rect x="122" y="248" width="102" height="124" fill="#e3d29f"/>
+    <rect x="270" y="84" width="124" height="108" fill="#d6e4a8"/><rect x="400" y="84" width="128" height="108" fill="#e8dbae"/>
+    <rect x="270" y="248" width="124" height="124" fill="#e5d7a4"/><rect x="400" y="248" width="128" height="124" fill="#cfe1a1"/>
+    <rect x="576" y="84" width="96" height="108" fill="#cfe2a4"/><rect x="678" y="84" width="104" height="108" fill="#e6d9a8"/>
+    <rect x="576" y="248" width="96" height="124" fill="#e3d29f"/><rect x="678" y="248" width="104" height="124" fill="#d4e3a8"/>
+  </g>
+  <g fill="#b5674a"><rect x="150" y="110" width="40" height="30"/><rect x="304" y="276" width="46" height="34"/><rect x="438" y="112" width="44" height="32"/><rect x="706" y="274" width="44" height="32"/></g>
+  <g fill="#7b4333" opacity=".6"><rect x="150" y="125" width="40" height="15"/><rect x="304" y="293" width="46" height="17"/><rect x="438" y="128" width="44" height="16"/><rect x="706" y="290" width="44" height="16"/></g>
+  <g fill="#4f8a4a"><circle cx="60" cy="40" r="16"/><circle cx="130" cy="30" r="12"/><circle cx="330" cy="38" r="15"/><circle cx="470" cy="32" r="12"/><circle cx="610" cy="40" r="16"/><circle cx="740" cy="34" r="12"/><circle cx="70" cy="414" r="15"/><circle cx="300" cy="420" r="13"/><circle cx="480" cy="416" r="15"/><circle cx="700" cy="420" r="14"/></g>
+  <rect x="6" y="209" width="14" height="20" fill="#164b3d"/><rect x="780" y="209" width="14" height="20" fill="#164b3d"/>
+</svg>

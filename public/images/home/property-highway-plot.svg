@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Plot beside a highway">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#78b4de"/><stop offset="1" stop-color="#f6ecd2"/></linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6c7078"/><stop offset="1" stop-color="#4b4f57"/></linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#sky)"/>
+  <ellipse cx="150" cy="80" rx="90" ry="12" fill="#fff" opacity=".75"/><ellipse cx="500" cy="110" rx="70" ry="9" fill="#fff" opacity=".6"/>
+  <path d="M0 220c120-24 200 6 320-8s220-10 320 4v264H0Z" fill="#78a35f"/>
+  <path d="M0 220c120-24 200 6 320-8s220-10 320 4v14H0Z" fill="#4f8a54"/>
+  <!-- highway in perspective -->
+  <path d="M250 232 L390 232 L640 480 L180 480Z" fill="url(#road)"/>
+  <path d="M320 232 L340 480" stroke="#f3efe0" stroke-width="5" stroke-dasharray="26 18" opacity=".9"/>
+  <path d="M250 232 L180 480M390 232 L640 480" stroke="#f3efe0" stroke-width="3" opacity=".7"/>
+  <!-- roadside plot -->
+  <path d="M0 300 L196 300 L130 480 H0Z" fill="#c8b27a"/>
+  <path d="M0 300 L196 300 L130 480" fill="none" stroke="#f4f1e6" stroke-width="5"/>
+  <g fill="#f4f1e6"><rect x="190" y="290" width="9" height="18"/><rect x="124" y="466" width="9" height="18"/></g>
+  <!-- hoarding -->
+  <rect x="30" y="198" width="120" height="66" rx="3" fill="#164b3d"/><rect x="35" y="203" width="110" height="56" rx="2" fill="none" stroke="#d9a848" stroke-width="2"/>
+  <rect x="86" y="264" width="7" height="46" fill="#4a3a2a"/>
+  <g fill="#d9a848"><rect x="46" y="218" width="78" height="6"/><rect x="54" y="232" width="62" height="5"/><rect x="58" y="243" width="54" height="5"/></g>
+  <!-- truck -->
+  <rect x="402" y="346" width="64" height="30" fill="#e8e4d6"/><rect x="466" y="354" width="26" height="22" fill="#d9a848"/><circle cx="420" cy="380" r="7" fill="#222"/><circle cx="478" cy="380" r="7" fill="#222"/>
+  <g fill="#3f7a46"><circle cx="560" cy="214" r="22"/><circle cx="600" cy="208" r="26"/><circle cx="214" cy="226" r="16"/></g>
+</svg>

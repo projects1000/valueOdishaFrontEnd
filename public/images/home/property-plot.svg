@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Fenced residential plot">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8dc3e6"/><stop offset="1" stop-color="#f7efd9"/></linearGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc46f"/><stop offset="1" stop-color="#6c9e4c"/></linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#sky)"/>
+  <ellipse cx="470" cy="70" rx="90" ry="12" fill="#fff" opacity=".75"/>
+  <path d="M0 250c80-30 160-10 240-26s170 0 240-14 120 4 160-2v270H0Z" fill="#4e8a54"/>
+  <g fill="#e7dcc5"><rect x="60" y="226" width="70" height="40"/><rect x="480" y="222" width="86" height="46"/></g>
+  <g fill="#b5674a"><path d="M54 228l41-22 41 22Z"/><path d="M474 224l49-26 49 26Z"/></g>
+  <rect y="266" width="640" height="214" fill="url(#land)"/>
+  <path d="M120 480 L230 300 H470 L600 480Z" fill="#c8a76f" opacity=".55"/>
+  <!-- boundary wall -->
+  <path d="M206 300 H494 L590 440 H110Z" fill="none" stroke="#f4f1e6" stroke-width="5"/>
+  <g fill="#f4f1e6"><rect x="200" y="288" width="9" height="18"/><rect x="490" y="288" width="9" height="18"/><rect x="104" y="428" width="12" height="26"/><rect x="584" y="428" width="12" height="26"/></g>
+  <!-- sign board -->
+  <rect x="300" y="352" width="100" height="56" rx="3" fill="#164b3d"/><rect x="304" y="356" width="92" height="48" rx="2" fill="none" stroke="#d9a848" stroke-width="2"/>
+  <rect x="332" y="408" width="6" height="36" fill="#4a3a2a"/><rect x="362" y="408" width="6" height="36" fill="#4a3a2a"/>
+  <g fill="#d9a848"><rect x="314" y="368" width="72" height="5"/><rect x="322" y="382" width="56" height="4"/><rect x="326" y="392" width="48" height="4"/></g>
+  <g fill="#3f7a46"><circle cx="30" cy="256" r="26"/><circle cx="610" cy="250" r="30"/><circle cx="170" cy="252" r="20"/></g>
+</svg>

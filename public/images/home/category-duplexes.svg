@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Contemporary duplex villa">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cc0e4"/><stop offset="1" stop-color="#f6ecd5"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a9d2e6"/><stop offset="1" stop-color="#4c7da0"/></linearGradient>
+    <pattern id="slats" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#7a4c2c"/><rect width="3" height="8" fill="#9b6a41"/></pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <ellipse cx="620" cy="80" rx="110" ry="14" fill="#fff" opacity=".7"/>
+  <rect y="360" width="800" height="90" fill="#6a9a58"/>
+  <path d="M250 450 L350 360 H520 L640 450Z" fill="#b9b5ac"/>
+  <rect x="150" y="240" width="500" height="122" fill="#f3f0ea"/>
+  <rect x="150" y="240" width="500" height="8" fill="#2c2a28"/>
+  <rect x="176" y="264" width="200" height="98" fill="url(#glass)"/>
+  <path d="M243 264v98M310 264v98" stroke="#2c2a28" stroke-width="4"/>
+  <rect x="410" y="276" width="110" height="86" fill="url(#slats)"/>
+  <rect x="542" y="262" width="92" height="100" fill="#d7d2c8"/><rect x="552" y="272" width="72" height="90" fill="#8e8a82"/>
+  <rect x="240" y="130" width="380" height="112" fill="#faf8f3"/>
+  <rect x="226" y="118" width="408" height="14" fill="#2c2a28"/>
+  <rect x="264" y="154" width="170" height="70" fill="url(#glass)"/><path d="M321 154v70M378 154v70" stroke="#2c2a28" stroke-width="4"/>
+  <rect x="468" y="146" width="130" height="86" fill="url(#slats)"/>
+  <rect x="240" y="234" width="380" height="10" fill="#b8b2a4"/>
+  <g fill="#3f7a46"><ellipse cx="110" cy="352" rx="50" ry="38"/><ellipse cx="700" cy="350" rx="56" ry="40"/><ellipse cx="160" cy="366" rx="30" ry="14"/><ellipse cx="660" cy="368" rx="34" ry="14"/></g>
+  <rect x="104" y="340" width="12" height="28" fill="#5b3b24"/>
+</svg>
